@@ -24,17 +24,18 @@ Unemployment:
 It is important to understand that the unemployment rate for Imperial County has, for decades, been at multiple times the state and national rates.  Sources: https://fred.stlouisfed.org/series/UNRATENSA, https://fred.stlouisfed.org/series/CAURN, https://fred.stlouisfed.org/series/CAIMPE5URN.
 
 Low Wages:
+
 Also, in Imperial County, incomes are lower and a much higher percentage of people live in poverty as compared to the whole of California and the United States.  Seasonal farm working is a big part of the local economy.  The off-season layoffs and the low wages of seasonal farm working create a risk of eviction if a person has an unexpected medical emergency.  
 Median Household Income from 2020-2024 (in 2024 dollars):
-Imperial County	California	United States
-$57,681	$99,122	$80,734
+<img width="920" height="72" alt="image" src="https://github.com/user-attachments/assets/19c3eefc-44c3-4428-9604-de23cc112694" />
+
 
 Per Capita Income from 2020-2024 (in 2024 dollars):
-Imperial County	California	United States
-$23,552	$49,513	$44,673
+<img width="927" height="76" alt="image" src="https://github.com/user-attachments/assets/5d8f4f99-05e2-4000-b6e8-bedce22fe76b" />
+
 
 Persons in poverty, percentage (2025 estimates):
-Imperial County	California	United States
-18.8%	11.4%	10.2%
+<img width="915" height="67" alt="image" src="https://github.com/user-attachments/assets/7f81b4d7-e682-4a24-a09a-1efedd7e8cee" />
+
 
 Sources: https://www.census.gov/quickfacts/fact/table/US,CA,imperialcountycalifornia/INC110224; https://ruralhome.org/wp-content/uploads/2021/05/rvmarch2016-9.pdf 
