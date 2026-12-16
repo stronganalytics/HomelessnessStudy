@@ -1,5 +1,4 @@
-# Homelessness Study
-## Homelessness Study for Southern California
+# Homelessness Study for Southern California
 
 In my Business Analytics course at CSUSB, we were given general instructions to examine homelessness and explore whether solutions being implemented were having a sufficient impact.
 
