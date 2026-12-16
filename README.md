@@ -2,6 +2,11 @@
 
 In my Business Analytics course at CSUSB, we were given general instructions to examine homelessness and explore whether solutions being implemented were having a sufficient impact.  It was up to us to find relevant data sources and to determine the processes that we would use to carry out this study.
 
+Tools: ArcGIS Pro, Microsoft Excel, PivotTables/PivotCharts
+Data: HUD, U.S. Census Bureau, FRED, Housing Assistance Council
+Objective: Evaluate homelessness conditions and intervention effectiveness in Southern California, with a focus on Imperial County
+Key finding: Street outreach appears to be a larger performance gap than permanent-housing retention in Imperial County
+
 How serious is homelessness in Southern California?  I began with a high-level overview of the issue by creating the below choropleth map using ArcGIS Pro with geographic boundaries and point-in-time (PIT) estimates of overall homelessness for each Continuum of Care region in Southern California.  PIT estimates of homelessness are obtained by counting the number of homeless people on one night each year in January.  A Continuum of Care is a region set up by the U.S. Department of Housing and Urban Development (HUD) for administration over homelessness care.  Overall homelessness includes those who are unsheltered and those who have been provided with shelter.  Data is from hudexchange.info.  
 
 <img width="943" height="1222" alt="image" src="https://github.com/user-attachments/assets/00cb9274-1930-4eca-8cd5-31badac3962e" />
@@ -73,7 +78,7 @@ Source: https://www.hudexchange.info/resource/5691/system-performance-measures-d
 
 <img width="952" height="552" alt="image" src="https://github.com/user-attachments/assets/dae0e0c3-6d8d-4aa1-b774-c72775cadfaf" />
 
-The Pivot Table shows two columns, the first being the percent of persons who exit emergency shelters (ES), transitional housing (TH), safe havens (SH), and rapid re-housing (RRH) successfully by moving into a stable permanent housing situation.  The second column is the percent who make it to that point and stay at that point.  In Imperial County, **from 2020 to 2022, less than 50% of people were exiting emergency shelters, transitional housing, safe havens, and rapid re-housing and entering permanent housing.**  However, from 2023 to 2024, this percentage rose to 69% in 2023 and 75% in 2024, which puts Imperial County to a better success rate than nearby San Bernardino and Riverside counties.  Based on our data from 2021 to 2024, **once persons take permanent housing, they overwhelmingly stay in permanent housing or exit to permanent destinations**, both of which are successful outcomes (2020 shows 0% because 0 persons were recorded that year as exiting or remaining in permanent housing).
+The PivotTable shows two columns, the first being the percent of persons who exit emergency shelters (ES), transitional housing (TH), safe havens (SH), and rapid re-housing (RRH) successfully by moving into a stable permanent housing situation.  The second column is the percent who make it to that point and stay at that point.  In Imperial County, **from 2020 to 2022, less than 50% of people were exiting emergency shelters, transitional housing, safe havens, and rapid re-housing and entering permanent housing.**  However, from 2023 to 2024, this percentage rose to 69% in 2023 and 75% in 2024, which puts Imperial County to a better success rate than nearby San Bernardino and Riverside counties.  Based on our data from 2021 to 2024, **once persons take permanent housing, they overwhelmingly stay in permanent housing or exit to permanent destinations**, both of which are successful outcomes (2020 shows 0% because 0 persons were recorded that year as exiting or remaining in permanent housing).
 
 Source: https://www.hudexchange.info/resource/5691/system-performance-measures-data-since-fy-2015/
 
