@@ -63,7 +63,7 @@ We are funding street outreach, where volunteers engage homeless people living o
 
 <img width="897" height="661" alt="image" src="https://github.com/user-attachments/assets/960bd6c4-285d-48d7-a9a4-f911bd8b95d7" />
 
-In Imperial County, **we are getting people off the streets,** but we could work to improve our success rate.  2020 is an anomaly because we only made outreach to five people and housed four of them which gave us an 80% success rate.  We held a competitive percentage to Riverside and San Bernardino counties, but our success rate has dropped. We might consider being more direct at getting people to housing more quickly before we lose contact.  We might also hold discussions to evaluate what might have occurred in 2023 and 2024 that caused the success to drop.  We might work to make entry to housing services more seamless and prompt.
+In Imperial County, **we are getting people off the streets,** but we could work to improve our success rate.  2020 is an anomaly because we only made outreach to five people and housed four of them which gave us an 80% success rate.  Imperial County's success rate was previously comparable to those of Riverside and San Bernardino counties, but that success rate has dropped. We might consider being more direct at getting people to housing more quickly before we lose contact.  We might also hold discussions to evaluate what might have occurred in 2023 and 2024 that caused the success to drop.  We might work to make entry to housing services more seamless and prompt.
 
 Source: https://www.hudexchange.info/resource/5691/system-performance-measures-data-since-fy-2015/
 
