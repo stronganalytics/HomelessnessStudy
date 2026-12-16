@@ -28,7 +28,7 @@ It is important to understand that the unemployment rate for Imperial County has
 
 ### Low Wages:
 
-Also, in Imperial County, incomes are lower and a much higher percentage of people live in poverty as compared to the whole of California and the United States.  Seasonal farm working is a big part of the local economy.  The off-season layoffs and the low wages of seasonal farm working create a risk of eviction if a person has an unexpected medical emergency.  
+Also, in Imperial County, incomes are lower and a much higher percentage of people live in poverty as compared to the whole of California and the United States.  Seasonal farm work is a significant part of the local economy.  The off-season layoffs and the low wages of seasonal farm work create a risk of eviction if a person has an unexpected medical emergency.  
 
 Median Household Income from 2020-2024 (in 2024 dollars):
 <img width="920" height="72" alt="image" src="https://github.com/user-attachments/assets/19c3eefc-44c3-4428-9604-de23cc112694" />
