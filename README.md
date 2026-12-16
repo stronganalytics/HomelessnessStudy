@@ -5,8 +5,11 @@ In my Business Analytics course at CSUSB, we were given general instructions to 
 --------------------------------------------------------------------------------------------------
 
 Tools: ArcGIS Pro, Microsoft Excel, PivotTables/PivotCharts
+
 Data: HUD, U.S. Census Bureau, FRED, Housing Assistance Council
+
 Objective: Evaluate homelessness conditions and intervention effectiveness in Southern California, with a focus on Imperial County
+
 Key finding: Street outreach appears to be a larger performance gap than permanent-housing retention in Imperial County
 
 --------------------------------------------------------------------------------------------------
