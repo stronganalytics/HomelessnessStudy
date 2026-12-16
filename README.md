@@ -23,9 +23,11 @@ Unemployment:
 
 It is important to understand that the unemployment rate for Imperial County has, for decades, been at multiple times the state and national rates.  Sources: https://fred.stlouisfed.org/series/UNRATENSA, https://fred.stlouisfed.org/series/CAURN, https://fred.stlouisfed.org/series/CAIMPE5URN.
 
+
 Low Wages:
 
 Also, in Imperial County, incomes are lower and a much higher percentage of people live in poverty as compared to the whole of California and the United States.  Seasonal farm working is a big part of the local economy.  The off-season layoffs and the low wages of seasonal farm working create a risk of eviction if a person has an unexpected medical emergency.  
+
 Median Household Income from 2020-2024 (in 2024 dollars):
 <img width="920" height="72" alt="image" src="https://github.com/user-attachments/assets/19c3eefc-44c3-4428-9604-de23cc112694" />
 
@@ -39,3 +41,10 @@ Persons in poverty, percentage (2025 estimates):
 
 
 Sources: https://www.census.gov/quickfacts/fact/table/US,CA,imperialcountycalifornia/INC110224; https://ruralhome.org/wp-content/uploads/2021/05/rvmarch2016-9.pdf 
+
+
+Affordable Housing Shortage:
+
+There is a shortage of affordable housing for farmworkers.  There is a problem of poor-quality housing infested with vermin.  A report by the Housing Assistance Council reports poor housing quality enforcement and a shortage of homeless shelters (including mixed gender shelters that allow families to stay together) as contributors to homelessness.
+
+Source: https://ruralhome.org/wp-content/uploads/2021/05/rvmarch2016-9.pdf
