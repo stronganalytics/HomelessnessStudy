@@ -1,6 +1,6 @@
 # Homelessness Study for Southern California
 
-In my Business Analytics course at CSUSB, we were given general instructions to examine homelessness and explore whether solutions being implemented were having a sufficient impact.
+In my Business Analytics course at CSUSB, we were given general instructions to examine homelessness and explore whether solutions being implemented were having a sufficient impact.  It was up to us to find relevant data sources and to determine the processes that we would use to carry out this study.
 
 How serious is homelessness in Southern California?  I began with a high-level overview of the issue by creating the below choropleth map using ArcGIS Pro with geographic boundaries and point-in-time (PIT) estimates of overall homelessness for each Continuum of Care region in Southern California.  PIT estimates of homelessness are obtained by counting the number of homeless people on one night each year in January.  A Continuum of Care is a region set up by the U.S. Department of Housing and Urban Development (HUD) for administration over homelessness care.  Overall homelessness includes those who are unsheltered and those who have been provided with shelter.  Data is from hudexchange.info.  
 
