@@ -13,3 +13,28 @@ Los Angeles County showed the number of homeless people in 2024 to be 71,201, an
 
 This table shows that Imperial County has a slightly more serious homeless count per population than that of Los Angeles County.  I decided to focus study on Imperial County.
 
+**Overview of Causes of Homelessness in Imperial County**
+
+Why is homelessness so prevalent in Imperial County?
+
+Unemployment:
+ 
+<img width="917" height="512" alt="image" src="https://github.com/user-attachments/assets/51aca55c-876b-4f89-bb6c-d1b6b1e318f2" />
+
+It is important to understand that the unemployment rate for Imperial County has, for decades, been at multiple times the state and national rates.  Sources: https://fred.stlouisfed.org/series/UNRATENSA, https://fred.stlouisfed.org/series/CAURN, https://fred.stlouisfed.org/series/CAIMPE5URN.
+
+Low Wages:
+Also, in Imperial County, incomes are lower and a much higher percentage of people live in poverty as compared to the whole of California and the United States.  Seasonal farm working is a big part of the local economy.  The off-season layoffs and the low wages of seasonal farm working create a risk of eviction if a person has an unexpected medical emergency.  
+Median Household Income from 2020-2024 (in 2024 dollars):
+Imperial County	California	United States
+$57,681	$99,122	$80,734
+
+Per Capita Income from 2020-2024 (in 2024 dollars):
+Imperial County	California	United States
+$23,552	$49,513	$44,673
+
+Persons in poverty, percentage (2025 estimates):
+Imperial County	California	United States
+18.8%	11.4%	10.2%
+
+Sources: https://www.census.gov/quickfacts/fact/table/US,CA,imperialcountycalifornia/INC110224; https://ruralhome.org/wp-content/uploads/2021/05/rvmarch2016-9.pdf 
