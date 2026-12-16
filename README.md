@@ -59,7 +59,7 @@ Source: https://ruralhome.org/wp-content/uploads/2021/05/rvmarch2016-9.pdf
 
 We are funding street outreach, where volunteers engage homeless people living on the streets and attempt to connect them with local resources.  An “exit” from street outreach means that after we made contact with the homeless individual, the outcome was either successful (person placed in some kind of housing) or unsuccessful (we lost contact with the person, the person passed away, the person went to a hospital or jail, etc.)
 
-<img width="932" height="442" alt="image" src="https://github.com/user-attachments/assets/e067b81a-d6fb-499f-86a4-4030012166b3" />\
+<img width="932" height="442" alt="image" src="https://github.com/user-attachments/assets/e067b81a-d6fb-499f-86a4-4030012166b3" />
 
 <img width="897" height="661" alt="image" src="https://github.com/user-attachments/assets/960bd6c4-285d-48d7-a9a4-f911bd8b95d7" />
 
@@ -67,7 +67,7 @@ In Imperial County, **we are getting people off the streets,** but we could work
 
 
 ### Affordable Housing Interventions 
-<img width="927" height="420" alt="image" src="https://github.com/user-attachments/assets/2ee89b5b-7c67-4070-b531-c3bc3650f4d1" />\
+<img width="927" height="420" alt="image" src="https://github.com/user-attachments/assets/2ee89b5b-7c67-4070-b531-c3bc3650f4d1" />
 
 <img width="952" height="552" alt="image" src="https://github.com/user-attachments/assets/dae0e0c3-6d8d-4aa1-b774-c72775cadfaf" />
 
