@@ -65,13 +65,17 @@ We are funding street outreach, where volunteers engage homeless people living o
 
 In Imperial County, **we are getting people off the streets,** but we could work to improve our success rate.  2020 is an anomaly because we only made outreach to five people and housed four of them which gave us an 80% success rate.  We held a competitive percentage to Riverside and San Bernardino counties, but our success rate has dropped. We might consider being more direct at getting people to housing more quickly before we lose contact.  We might also hold discussions to evaluate what might have occurred in 2023 and 2024 that caused the success to drop.  We might work to make entry to housing services more seamless and prompt.
 
+Source: https://www.hudexchange.info/resource/5691/system-performance-measures-data-since-fy-2015/
+
 
 ### Affordable Housing Interventions 
 <img width="927" height="420" alt="image" src="https://github.com/user-attachments/assets/2ee89b5b-7c67-4070-b531-c3bc3650f4d1" />
 
 <img width="952" height="552" alt="image" src="https://github.com/user-attachments/assets/dae0e0c3-6d8d-4aa1-b774-c72775cadfaf" />
 
-The Pivot Table shows two columns, the first being the percent of persons who exit emergency shelters (ES), transitional housing (TH), safe havens (SH), and rapid re-housing (RRH) successfully by moving into a stable permanent housing situation.  The second column is the percent who make it to that point and stay at that point.  In Imperial County, **typically 50-75% of people are exiting emergency shelters, transitional housing, safe havens, and rapid re-housing and entering permanent housing,** which puts Imperial County to a comparable success rate and sometimes better success rate than nearby San Bernardino and Riverside counties.  Based on our data from 2021 to 2024, **once persons take permanent housing, they overwhelmingly stay in permanent housing.**
+The Pivot Table shows two columns, the first being the percent of persons who exit emergency shelters (ES), transitional housing (TH), safe havens (SH), and rapid re-housing (RRH) successfully by moving into a stable permanent housing situation.  The second column is the percent who make it to that point and stay at that point.  In Imperial County, **typically 50-75% of people are exiting emergency shelters, transitional housing, safe havens, and rapid re-housing and entering permanent housing,** which puts Imperial County to a comparable success rate and sometimes better success rate than nearby San Bernardino and Riverside counties.  Based on our data from 2021 to 2024, **once persons take permanent housing, they overwhelmingly stay in permanent housing or exit to permanent destinations**, both of which are successful outcomes (2020 shows 0% because 0 persons were recorded that year as leaving permanent housing).
+
+Source: https://www.hudexchange.info/resource/5691/system-performance-measures-data-since-fy-2015/
 
 
 ## What is the next action to take? ##
