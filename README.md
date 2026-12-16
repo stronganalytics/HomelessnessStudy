@@ -13,7 +13,7 @@ Los Angeles County showed the number of homeless people in 2024 to be 71,201, an
 This table shows that Imperial County has a slightly more serious homeless count per population than that of Los Angeles County.  I decided to focus study on Imperial County.
 
 
-## Overview of Causes of Homelessness in Imperial County
+## Overview of the Context and the Potential Contributing Factors to Homelessness in Imperial County
 
 ### Why is homelessness so prevalent in Imperial County?
 
