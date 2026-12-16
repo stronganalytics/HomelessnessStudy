@@ -51,3 +51,29 @@ Sources: https://www.census.gov/quickfacts/fact/table/US,CA,imperialcountycalifo
 There is a shortage of affordable housing for farmworkers.  There is a problem of poor-quality housing infested with vermin.  A report by the Housing Assistance Council reports poor housing quality enforcement and a shortage of homeless shelters (including mixed gender shelters that allow families to stay together) as contributors to homelessness.
 
 Source: https://ruralhome.org/wp-content/uploads/2021/05/rvmarch2016-9.pdf
+
+
+## Overview of Interventions we are Funding and whether these Interventions are having an Impact
+
+### Street Outreach
+
+We are funding street outreach, where volunteers engage homeless people living on the streets and attempt to connect them with local resources.  An “exit” from street outreach means that after we made contact with the homeless individual, the outcome was either successful (person placed in some kind of housing) or unsuccessful (we lost contact with the person, the person passed away, the person went to a hospital or jail, etc.)
+
+<img width="975" height="460" alt="image" src="https://github.com/user-attachments/assets/0237f064-b590-40b5-9cfe-95c394bf8978" />
+
+<img width="897" height="661" alt="image" src="https://github.com/user-attachments/assets/960bd6c4-285d-48d7-a9a4-f911bd8b95d7" />
+
+In Imperial County, **we are getting people off the streets,** but we could work to improve our success rate.  2020 is an anomaly because we only made outreach to five people and housed four of them which gave us an 80% success rate.  We held a competitive percentage to Riverside and San Bernardino counties, but our success rate has dropped. We might consider being more direct at getting people to housing more quickly before we lose contact.  We might also hold discussions to evaluate what might have occurred in 2023 and 2024 that caused the success to drop.  We might work to make entry to housing services more seamless and prompt.
+
+
+### Affordable Housing Interventions 
+<img width="975" height="432" alt="image" src="https://github.com/user-attachments/assets/8c1f8244-fe74-48c7-b43a-96ac1ed9210d" />
+
+<img width="952" height="552" alt="image" src="https://github.com/user-attachments/assets/dae0e0c3-6d8d-4aa1-b774-c72775cadfaf" />
+
+The Pivot Table shows two columns, the first being the percent of persons who exit emergency shelters (ES), transitional housing (TH), safe havens (SH), and rapid re-housing (RRH) successfully by moving into a stable permanent housing situation.  The second column is the percent who make it to that point and stay at that point.  In Imperial County, **typically 50-75% of people are exiting emergency shelters, transitional housing, safe havens, and rapid re-housing and entering permanent housing,** which puts Imperial County to a comparable success rate and sometimes better success rate than nearby San Bernardino and Riverside counties.  **Once persons take permanent housing, they overwhelmingly stay in permanent housing.**
+
+
+## What is the next action to take? ##
+
+There is a pipeline for helping people to progress to better living situations.  It may begin with unsheltered homeless persons and approaching them with **street outreach**.  For those within sheltered homelessness, it will begin with helping them to **transition to permanent housing**.  In Imperial County, we are indeed getting that done and it is working, **though there is room to improve the street outreach and to improve the transition experience to permanent housing**.  We should invest in ways to streamline the transition steps along this pipeline to remove as many bumps and seams as possible.
